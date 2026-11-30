@@ -25,7 +25,7 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
   ).length;
 
   return (
-    <nav className="md:hidden fixed bottom-0 left-0 right-0 bg-[#064e3b] text-white border-t border-emerald-800/80 px-2 py-1.5 z-30 flex items-center justify-around shadow-2xl safe-area-pb">
+    <nav className="md:hidden fixed bottom-0 left-0 right-0 bg-[#06261B] text-white border-t border-emerald-800/80 px-2 py-1.5 z-30 flex items-center justify-around shadow-2xl safe-area-pb">
       {/* Overview */}
       <button
         onClick={() => setCurrentTab('overview')}
