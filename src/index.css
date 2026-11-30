@@ -1,28 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-@layer base {
-  body {
-    @apply font-sans text-slate-900 bg-[#f8fafc];
-  }
+:root{color-scheme:light;--aa-forest:#06261B;--aa-forest-mid:#0F4F3A;--aa-gold:#D4AF37;--aa-ink:#182420;--aa-muted:#65766B;--aa-canvas:#F1F4F1;--aa-surface:#FFFFFF;--aa-border:#DDE5DF}
+@layer base{
+ html{min-width:320px;background:var(--aa-canvas)}
+ body{@apply font-sans antialiased;color:var(--aa-ink);background:var(--aa-canvas);font-feature-settings:"ss01" on}
+ h1,h2,h3,h4,h5,h6{font-family:'Outfit','Plus Jakarta Sans',sans-serif;letter-spacing:-.025em}
+ button,input,select,textarea{font:inherit}
+ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(212,175,55,.55);outline-offset:2px}
+ ::selection{background:rgba(212,175,55,.28);color:var(--aa-forest)}
 }
-
-/* Custom Sleek Scrollbars */
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
-
-::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 9999px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
-}
+.bg-white{background-color:var(--aa-surface)}
+.border-slate-200{border-color:var(--aa-border)}
+.text-slate-900{color:var(--aa-ink)}
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:#C4D0C7;border-radius:9999px}
+::-webkit-scrollbar-thumb:hover{background:#91A197}
+.safe-area-pb{padding-bottom:max(.375rem,env(safe-area-inset-bottom))}
