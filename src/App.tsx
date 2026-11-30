@@ -110,7 +110,7 @@ export const App: React.FC = () => {
   }
 
   return (
-    <div className="flex h-screen w-screen overflow-hidden bg-[#f8fafc] font-sans">
+    <div className="flex h-screen w-screen overflow-hidden bg-[#F1F4F1] font-sans">
       {/* Responsive Left Sidebar */}
       <Sidebar
         currentTab={currentTab}
