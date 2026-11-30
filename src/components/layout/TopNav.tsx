@@ -108,7 +108,7 @@ export const TopNav: React.FC<TopNavProps> = ({
   };
 
   return (
-    <header className="h-16 bg-white border-b border-slate-200 px-3 sm:px-6 flex items-center justify-between z-20 shadow-xs shrink-0">
+    <header className="h-16 bg-white/95 backdrop-blur border-b border-slate-200 px-3 sm:px-6 flex items-center justify-between z-20 shadow-[0_1px_8px_rgba(6,38,27,0.04)] shrink-0">
       {/* Left: Mobile Hamburger & Page Title */}
       <div className="flex items-center space-x-2 sm:space-x-3 min-w-0">
         <button
