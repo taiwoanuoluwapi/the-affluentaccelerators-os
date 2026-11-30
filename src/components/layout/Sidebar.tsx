@@ -170,17 +170,17 @@ export const Sidebar: React.FC<SidebarProps> = ({
 
       {/* Sidebar Element */}
       <aside
-        className={`fixed md:relative inset-y-0 left-0 z-50 flex flex-col bg-[#064e3b] text-slate-100 border-r border-[#047857]/40 transition-all duration-300 select-none shadow-xl ${
+        className={`fixed md:relative inset-y-0 left-0 z-50 flex flex-col bg-[#06261B] text-slate-100 border-r border-[#0F4F3A]/50 transition-all duration-300 select-none shadow-xl ${
           mobileSidebarOpen
             ? 'translate-x-0 w-72'
             : '-translate-x-full md:translate-x-0 ' + (collapsed ? 'md:w-20' : 'md:w-64')
         }`}
       >
         {/* Brand Header */}
-        <div className="h-16 flex items-center justify-between px-4 border-b border-emerald-800/60 bg-[#043e2f]">
+        <div className="h-16 flex items-center justify-between px-4 border-b border-emerald-800/60 bg-[#03150E]">
           <div className="flex items-center space-x-3 overflow-hidden">
             <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center shadow-lg shadow-emerald-950/40 border border-emerald-300/40 shrink-0">
-              <span className="text-white font-extrabold text-xl tracking-wider font-mono">AO</span>
+              <span className="text-white font-extrabold text-xl tracking-wider font-mono">AA</span>
             </div>
             {(!collapsed || mobileSidebarOpen) && (
               <div className="flex flex-col min-w-0">
@@ -193,7 +193,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                   </span>
                 </div>
                 <span className="text-[10px] text-emerald-200/70 truncate font-medium">
-                  The Affluentaccelerators
+                  PEOPLE · BUSINESS · IMPACT
                 </span>
               </div>
             )}
@@ -281,7 +281,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
         </nav>
 
         {/* User Session Footer */}
-        <div className="p-3 border-t border-emerald-800/60 bg-[#043e2f]">
+        <div className="p-3 border-t border-emerald-800/60 bg-[#03150E]">
           <div
             className={`flex items-center ${
               collapsed && !mobileSidebarOpen ? 'justify-center' : 'space-x-3'
