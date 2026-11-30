@@ -185,7 +185,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             {(!collapsed || mobileSidebarOpen) && (
               <div className="flex flex-col min-w-0">
                 <div className="flex items-center space-x-1.5">
-                  <span className="font-extrabold text-lg text-white tracking-tight">
+                  <span className="font-serif-brand text-[15px] font-bold text-white tracking-tight">
                     Affluent<span className="text-amber-400">OS</span>
                   </span>
                   <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-800/80 text-emerald-200 border border-emerald-700">
